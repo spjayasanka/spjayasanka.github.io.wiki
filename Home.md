@@ -50,7 +50,7 @@ goods in building their dream homes.</p>
 <img src = "https://raw.githubusercontent.com/spjayasanka/spjayasanka.github.io/main/WBS-page-001.jpg">
 
 <h1>Use case Diagram og the project </h1>
-<img src = "https://raw.githubusercontent.com/spjayasanka/spjayasanka.github.io/main/WBS-page-001.jpg">
+<img src = "https://github.com/spjayasanka/spjayasanka.github.io/blob/main/Use%20case-page-001.jpg">
   
   
 

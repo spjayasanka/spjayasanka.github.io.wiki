@@ -38,7 +38,9 @@ goods in building their dream homes.</p>
 
 <h1>Project Architecture and Description</h1>
   
-  <img src = "https://raw.githubusercontent.com/spjayasanka/spjayasanka.github.io/main/Capture.JPG">
+  <a href = "https://raw.githubusercontent.com/spjayasanka/spjayasanka.github.io/main/Capture.JPG">view image</a>
+
+//<img src = "https://raw.githubusercontent.com/spjayasanka/spjayasanka.github.io/main/Capture.JPG">
   
 <h1>The ER diagram for the system</h1>  
 

@@ -1,0 +1,1 @@
+### The project details of software project related to the AS 471 course of the faculty of science.
